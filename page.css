@@ -1,0 +1,138 @@
+body{
+    background-color:lightblue;
+    color: black;
+    padding: 5PX;
+    border: 5px;
+    margin: 10px;
+    max-height: auto;
+    box-sizing: border-box;
+}
+header{
+    display: flex;
+    background-color: pink;
+    height: 200px;
+    border-radius: 15px;
+    width: 90%;
+    justify-content: space-between;
+    justify-self: center;
+   
+}
+h2{
+    color: navy;
+    text-decoration: underline solid;
+}
+
+header img{
+    border-radius: 25%;
+    
+}
+nav a{
+    color: #DF00FF;
+    justify-content: space-evenly;
+    text-decoration: none;
+    justify-content: space-evenly;
+
+}
+nav{
+    position: sticky;
+}
+.navbar{
+    margin: 15px;
+    gap: 15px;
+    font-weight: 200;
+
+}
+main{
+    display: flex;
+    flex-grow: 1;
+}
+article{
+    width: 65%;
+    flex-grow: 1;
+    box-sizing: border-box;
+}
+.cards table,  th, td{
+    background-color: pink;
+    color: black;
+    border-collapse: collapse;
+    margin: 50px;
+    border: 1px solid #DF00FF ;
+    padding-left: 10px;
+    text-align: center;
+    
+}
+table{
+    margin: 20px;
+    flex-grow: 1;
+    width: 70%;
+    height: 100px;
+    justify-content: center;
+    justify-self: center;
+}
+#my-schedule table{
+    width: 80%;
+    height: 100vh;
+    justify-content: center;
+    justify-self: center;
+    flex-grow: 0;
+
+}
+#my-schedule th {
+    background-color:  #720058;
+    height: 30px;
+}
+section{
+    margin-bottom: 20px;
+}
+.hobbies{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    width: 100%;
+    height: 500px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 20px;
+    animation: alternate;
+}
+.info{
+    width: 400px;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    justify-self: center;
+    flex-grow: 1;
+    color: white;
+    background: #191919;
+    text-align: center;
+    border-radius: 15px;
+    box-shadow: 5px 5px 30px 30px #720058;
+  
+
+}
+.info input{
+    border: 0;
+    display: block;
+    flex-grow: 1;
+    border-radius: 15px;  
+}
+.Info input :hover{
+     transition:  #DF00FF;
+
+}
+.info textarea{
+    border: 0;
+    display: block;
+    border-radius: 15px;
+    
+}
+.space{
+    display: flex;
+    justify-content: space-evenly;
+}
+.footer{
+    margin-top: 50px;
+    background-color: pink;
+    color: #191919;
+}
